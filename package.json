@@ -47,6 +47,7 @@
     "@stdlib/napi-argv": "^0.2.3",
     "@stdlib/napi-argv-int64": "^0.2.3",
     "@stdlib/napi-argv-strided-float64array": "^0.2.3",
+    "@stdlib/napi-argv-strided-int32array": "^0.2.3",
     "@stdlib/napi-export": "^0.3.1",
     "@stdlib/strided-base-stride2offset": "^0.1.1",
     "@stdlib/utils-define-nonenumerable-read-only-property": "^0.2.3",
@@ -56,6 +57,7 @@
   "devDependencies": {
     "@stdlib/array-filled-by": "^0.3.1",
     "@stdlib/array-float64": "^0.2.3",
+    "@stdlib/array-int32": "^0.2.3",
     "@stdlib/assert-is-browser": "^0.2.3",
     "@stdlib/assert-is-same-float64array": "^0.2.3",
     "@stdlib/math-base-special-pow": "^0.3.1",

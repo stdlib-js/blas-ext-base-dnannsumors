@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-04)
+## Unreleased (2026-12-17)
+
+<section class="breaking-changes">
+
+### BREAKING CHANGES
+
+-   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays instead of a single array for storing both the sum and count. This change stems from a desire to unify the API design for strided functions returning multiple scalars values, some of which may require different precision (e.g., returning a count).
+
+</section>
+
+<!-- /.breaking-changes -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c) - **refactor:** update `blas/ext/base/dnannsumors` to use separate output arrays [(#17481)](https://github.com/stdlib-js/stdlib/pull/17481) _(by Ujjwal Verma)_
 -   [`35566af`](https://github.com/stdlib-js/stdlib/commit/35566af0add64775e60422fd16e50e1bec3947e7) - **docs:** fix C examples in READMEs [(#11229)](https://github.com/stdlib-js/stdlib/pull/11229) _(by anee3, Athan Reines)_
 -   [`a8e6f76`](https://github.com/stdlib-js/stdlib/commit/a8e6f760cc0b04517c3765f5bb7daa4df4932564) - **bench:** refactor to use dynamic memory allocation in `blas/ext/base/dnannsumors` [(#10654)](https://github.com/stdlib-js/stdlib/pull/10654) _(by Prajjwal Bajpai)_
 -   [`48ed6ee`](https://github.com/stdlib-js/stdlib/commit/48ed6eec2a17ef740b0d4c8ce607aeb0e0df214e) - **bench:** refactor to use string interpolation in blas/ext/base/dnannsumors [(#10538)](https://github.com/stdlib-js/stdlib/pull/10538) _(by Kamal Singh Rautela)_
@@ -26,11 +39,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Kamal Singh Rautela
 -   Prajjwal Bajpai
+-   Ujjwal Verma
 -   anee3
 
 </section>

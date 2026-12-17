@@ -1,9 +1,9 @@
-"use strict";var p=function(a,e){return function(){try{return e||a((e={exports:{}}).exports,e),e.exports}catch(i){throw (e=0, i)}};};var l=p(function(I,o){
-var y=require('@stdlib/math-base-assert-is-nan/dist');function h(a,e,i,q,r,f,g){var u,s,n,m,c,v;if(n=g,a<=0)return r[n]=0,r[n+f]=0,r;if(s=q,i===0)return y(e[s])?(r[n]=0,r[n+f]=0,r):(r[n]=e[s]*a,r[n+f]=a,r);for(v=0;v<a&&(c=e[s],y(c)!==!1);v++)s+=i;if(v===a)return r[n]=0,r[n+f]=0,r;for(m=1,u=c,s+=i,v+=1;v<a;v++)y(e[s])===!1&&(u+=e[s],m+=1),s+=i;return r[n]=u,r[n+f]=m,r}o.exports=h
-});var b=p(function(J,_){
-var R=require('@stdlib/strided-base-stride2offset/dist'),w=l();function z(a,e,i,q,r){return w(a,e,i,R(a,i),q,r,R(2,r))}_.exports=z
-});var x=p(function(K,k){
-var A=require('@stdlib/utils-define-nonenumerable-read-only-property/dist'),d=b(),B=l();A(d,"ndarray",B);k.exports=d
-});var C=require("path").join,D=require('@stdlib/utils-try-require/dist'),F=require('@stdlib/assert-is-error/dist'),G=x(),j,E=D(C(__dirname,"./native.js"));F(E)?j=G:j=E;module.exports=j;
+"use strict";var t=function(a,r){return function(){try{return r||a((r={exports:{}}).exports,r),r.exports}catch(e){throw (r=0, e)}};};var c=t(function(J,_){
+var j=require('@stdlib/math-base-assert-is-nan/dist');function h(a,r,e,d,n,s,q,u){var i,p,y,l,v;if(a<=0){n[s]=0,q[u]=0;return}if(i=d,e===0){if(j(r[i])){n[s]=0,q[u]=0;return}n[s]=r[i]*a,q[u]=a;return}for(v=0;v<a&&(l=r[i],j(l)!==!1);v++)i+=e;if(v===a){n[s]=0,q[u]=0;return}for(y=1,p=l,i+=e,v+=1;v<a;v++)j(r[i])===!1&&(p+=r[i],y+=1),i+=e;n[s]=p,q[u]=y}_.exports=h
+});var k=t(function(K,b){
+var o=require('@stdlib/strided-base-stride2offset/dist'),w=c();function z(a,r,e,d,n){w(a,r,e,o(a,e),d,0,n,0)}b.exports=z
+});var O=t(function(L,E){
+var A=require('@stdlib/utils-define-nonenumerable-read-only-property/dist'),x=k(),B=c();A(x,"ndarray",B);E.exports=x
+});var D=require("path").join,F=require('@stdlib/utils-try-require/dist'),G=require('@stdlib/assert-is-error/dist'),H=O(),R,g=F(D(__dirname,"./native.js"));G(g)?R=H:R=g;module.exports=R;
 /** @license Apache-2.0 */
 //# sourceMappingURL=index.js.map
