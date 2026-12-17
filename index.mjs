@@ -1,0 +1,4 @@
+// Copyright (c) 2026 The Stdlib Authors. License is Apache-2.0: http://www.apache.org/licenses/LICENSE-2.0
+/// <reference types="./index.d.ts" />
+import e from"https://cdn.jsdelivr.net/gh/stdlib-js/utils-define-nonenumerable-read-only-property@v0.2.3-esm/index.mjs";import r from"https://cdn.jsdelivr.net/gh/stdlib-js/strided-base-stride2offset@v0.1.1-esm/index.mjs";import s from"https://cdn.jsdelivr.net/gh/stdlib-js/math-base-assert-is-nan@v0.2.3-esm/index.mjs";function t(e,r,t,i,n,d,o,a){var f,m,v,l,j;if(e<=0)return n[d]=0,void(o[a]=0);if(f=i,0===t)return s(r[f])?(n[d]=0,void(o[a]=0)):(n[d]=r[f]*e,void(o[a]=e));for(j=0;j<e&&(l=r[f],!1!==s(l));j++)f+=t;if(j===e)return n[d]=0,void(o[a]=0);for(v=1,m=l,f+=t,j+=1;j<e;j++)!1===s(r[f])&&(m+=r[f],v+=1),f+=t;n[d]=m,o[a]=v}function i(e,s,i,n,d){t(e,s,i,r(e,i),n,0,d,0)}e(i,"ndarray",t);export{i as default,t as ndarray};
+//# sourceMappingURL=index.mjs.map
